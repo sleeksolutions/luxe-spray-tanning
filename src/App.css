@@ -153,10 +153,22 @@ button {
 
 .menu-toggle {
   display: none;
-  border: 0;
-  background: transparent;
+  border: 1.5px solid var(--gold);
+  background: rgba(245, 235, 221, .98);
+  border-radius: 999px;
+  width: 54px;
+  height: 54px;
   font-size: 25px;
   color: var(--black);
+  box-shadow: 0 3px 12px rgba(23, 21, 20, .15);
+  align-items: center;
+  justify-content: center;
+  transition: all .25s ease;
+}
+
+.menu-toggle:hover {
+  background: var(--cream);
+  transform: translateY(-2px);
 }
 
 /* HOMEPAGE HERO */
@@ -792,9 +804,12 @@ h2 {
   }
 
   .menu-toggle {
-    display: block;
-    font-size: 26px;
-    padding: 8px;
+    display: flex;
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    font-size: 25px;
+    padding: 0;
   }
 
   .navigation {
