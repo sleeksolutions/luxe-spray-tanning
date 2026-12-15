@@ -4,7 +4,7 @@ import luxeGoldLogo from './assets/luxegoldlogo.png'
 import TenYearsExperience from './assets/TenYearsExperience.png'
 import PersonalisedTanningImage from './assets/PersonalisedTanningImage.png'
 import PrivateHomeSalonImage from './assets/PrivateHomeSalonImage.png'
-import PersonalServiceImage from './assets/PersonalServiceImage.png'
+import PersonalServiceImage from './assets/personalServiceImage.png'
 import SkinConsciousApproachImage from './assets/SkinConsciousApproachImage.png'
 import './App.css'
 
