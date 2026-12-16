@@ -659,6 +659,46 @@ function App() {
 
         <p>Luxury spray tanning in Glasgow.</p>
 
+        <div className="footer-socials" aria-label="Follow Luxe on social media">
+          <a
+            className="social-link"
+            href="https://www.facebook.com/dionspraytans/?hpir=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit Luxe on Facebook"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.1H7v3.2h2.8V21h3.7Z" />
+            </svg>
+          </a>
+
+          <a
+            className="social-link"
+            href="https://www.instagram.com/luxespraytanning.gla?gwpx=MWxzaGMyYjlxdGdkYg%3D%3D&utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit Luxe on Instagram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.8" r="1" className="social-icon-fill" />
+            </svg>
+          </a>
+
+          <a
+            className="social-link"
+            href="https://www.tiktok.com/@luxespraytanning.gla?_r=1&_t=ZN-9CG7mBCGJE6"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit Luxe on TikTok"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16.6 3c.2 2.1 1.4 3.7 3.4 4.2v3.2c-1.8-.1-3.4-.7-4.8-1.8v6.8c0 3.4-2.7 5.8-6 5.8a5.7 5.7 0 1 1 1.8-11.1v3.5a2.4 2.4 0 1 0 .9 1.9V3h4.7Z" />
+            </svg>
+          </a>
+        </div>
+
         <button
           className="gold-button"
           onClick={() => navigate('booking')}
