@@ -991,6 +991,17 @@ h2 {
     padding: 75px 7%;
   }
 
+  /* ELFSIGHT REVIEWS - WIDER MOBILE LAYOUT */
+
+  .reviews-widget-container {
+    width: 100vw;
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+  }
+
   .service-grid {
     grid-template-columns: 1fr;
   }
