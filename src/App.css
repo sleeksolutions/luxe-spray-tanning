@@ -36,11 +36,11 @@ button {
 /* HEADER AND NAVIGATION */
 
 .header {
-  min-height: 95px;
+  min-height: 105px;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  padding: 6px 7%;
+  padding: 8px 5%;
   background-color: var(--ivory);
   background-image: url('./assets/zebra-header.png');
   background-size: cover;
@@ -48,7 +48,7 @@ button {
   background-repeat: no-repeat;
   position: relative;
   z-index: 20;
-  gap: 30px;
+  gap: 24px;
 }
 
 .brand,
@@ -63,7 +63,7 @@ button {
   border: 1.5px solid var(--gold);
   background: rgba(245, 235, 221, .98);
   border-radius: 999px;
-  padding: 0 12px;
+  padding: 5px 15px;
   color: var(--black);
   box-shadow: 0 3px 12px rgba(23, 21, 20, .15);
   transition: box-shadow .25s ease, transform .25s ease;
@@ -76,9 +76,9 @@ button {
 
 .header-logo {
   display: block;
-  width: 290px;
+  width: 185px;
   max-width: 100%;
-  max-height: 105px;
+  max-height: 75px;
   object-fit: contain;
 }
 
@@ -99,7 +99,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
+  flex: 1;
   gap: 12px;
 }
 
@@ -157,9 +157,9 @@ button {
   border: 1.5px solid var(--gold);
   background: rgba(245, 235, 221, .98);
   border-radius: 999px;
-  width: 54px;
-  height: 54px;
-  font-size: 25px;
+  width: 50px;
+  height: 50px;
+  font-size: 23px;
   color: var(--black);
   box-shadow: 0 3px 12px rgba(23, 21, 20, .15);
   align-items: center;
@@ -175,14 +175,14 @@ button {
 /* HOMEPAGE HERO */
 
 .hero {
-  min-height: auto;
+  min-height: 530px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   background: var(--cream);
   color: var(--black);
-  padding: 0 0 70px;
+  padding: 75px 7%;
   gap: 0;
   position: relative;
   text-align: center;
@@ -190,7 +190,7 @@ button {
 
 .hero-copy {
   width: 100%;
-  max-width: 1000px;
+  max-width: 850px;
   padding: 0;
   margin: 0 auto;
   display: flex;
@@ -199,40 +199,13 @@ button {
   position: relative;
 }
 
-/* Full-width taupe panel behind the logo */
-
-.hero-copy::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100vw;
-  height: 440px;
-  background: var(--taupe);
-  z-index: 0;
-}
-
-/* Keep the hero content above the background panel */
-
-.hero-copy > * {
-  position: relative;
-  z-index: 1;
-}
-
-.hero-logo {
-  display: block;
-  width: 500px;
-  max-width: 90%;
-  height: auto;
-  max-height: none;
-  object-fit: contain;
-  margin: 10px auto 4px;
+.hero-heading {
+  margin-top: 0;
 }
 
 .hero .eyebrow {
   color: #a98753;
-  margin-bottom: 10px;
+  margin-bottom: 18px;
 }
 
 .eyebrow {
@@ -257,7 +230,7 @@ button {
 .hero h1 em,
 h2 em,
 .page-section h1 em {
-  color: var(--gold);
+  color: var(--taupe);
   font-weight: 400;
 }
 
@@ -265,8 +238,8 @@ h2 em,
   display: flex;
   align-items: center;
   gap: 15px;
-  color: var(--gold);
-  margin: 28px 0;
+  color: var(--taupe);
+  margin: 25px 0;
   font-size: 17px;
   width: 180px;
 }
@@ -281,7 +254,7 @@ h2 em,
   font-size: 14px;
   line-height: 2;
   letter-spacing: .5px;
-  margin-bottom: 35px;
+  margin: 0 0 25px;
   color: #75665b;
 }
 
@@ -296,8 +269,9 @@ h2 em,
 .hero-location {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 25px;
-  margin-top: 65px;
+  margin-top: 35px;
   font-size: 9px;
   letter-spacing: 2px;
   color: #75665b;
@@ -333,7 +307,7 @@ h2 em,
 
 .intro {
   text-align: center;
-  background: #ffffff ;
+  background: #ffffff;
 }
 
 h2 {
@@ -781,17 +755,13 @@ h2 {
 
 @media (max-width: 1100px) {
   .header {
-    padding: 6px 4%;
-    gap: 18px;
-  }
-
-  .brand {
-    padding: 0 10px;
+    padding: 8px 3%;
+    gap: 14px;
   }
 
   .header-logo {
-    width: 220px;
-    max-height: 95px;
+    width: 150px;
+    max-height: 65px;
   }
 
   .navigation {
@@ -800,23 +770,44 @@ h2 {
 
   .nav-link {
     font-size: 9px;
-    padding: 8px 11px;
+    padding: 8px 10px;
   }
 
   .nav-book {
-    padding: 10px 15px;
+    padding: 10px 13px;
     font-size: 9px;
   }
 }
 
 @media (max-width: 900px) {
-  .hero {
-    gap: 30px;
-    padding-bottom: 55px;
+  .header {
+    min-height: 90px;
+    padding: 8px 3%;
+    gap: 10px;
   }
 
-  .hero-copy::before {
-    height: 400px;
+  .header-logo {
+    width: 125px;
+  }
+
+  .navigation {
+    gap: 5px;
+  }
+
+  .nav-link {
+    font-size: 8px;
+    padding: 8px 8px;
+    letter-spacing: .4px;
+  }
+
+  .nav-book {
+    padding: 9px 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .hero {
+    min-height: 480px;
   }
 
   .hero h1 {
@@ -832,30 +823,32 @@ h2 {
 
 @media (max-width: 700px) {
   .header {
-    min-height: 75px;
-    height: 75px;
-    padding: 6px 6%;
+    min-height: 78px;
+    height: 78px;
+    padding: 7px 6%;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    justify-content: space-between;
+    gap: 12px;
   }
 
   .brand {
-    padding: 0 9px;
+    padding: 4px 10px;
   }
 
   .header-logo {
-    width: 160px;
-    max-height: 75px;
+    width: 145px;
+    max-height: 62px;
   }
 
   .menu-toggle {
     display: flex;
     flex-shrink: 0;
     margin-left: auto;
-    width: 50px;
-    height: 50px;
-    font-size: 23px;
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
     padding: 0;
   }
 
@@ -871,6 +864,8 @@ h2 {
     flex-direction: column;
     align-items: stretch;
     gap: 13px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.12);
+    border-top: 2px solid var(--gold);
   }
 
   .navigation.open {
@@ -894,12 +889,13 @@ h2 {
     width: 100%;
     padding: 15px;
     margin-top: 5px;
+    font-size: 10px;
   }
 
   .hero {
     width: 100%;
-    min-height: auto;
-    padding: 0 0 45px;
+    min-height: 450px;
+    padding: 65px 7% 55px;
     gap: 0;
     text-align: center;
   }
@@ -908,17 +904,15 @@ h2 {
     width: 100%;
     max-width: 100%;
     margin: 0 auto;
-    padding: 0 7%;
+    padding: 0;
   }
 
-  .hero-copy::before {
-    height: 350px;
+  .hero-heading {
+    margin-top: 0;
   }
 
-  .hero-logo {
-    width: 500px;
-    max-width: 90%;
-    margin: 8px auto 4px;
+  .hero .eyebrow {
+    margin-bottom: 16px;
   }
 
   .hero h1 {
@@ -931,7 +925,8 @@ h2 {
 
   .hero-location {
     justify-content: center;
-    margin-top: 35px;
+    margin-top: 30px;
+    gap: 15px;
   }
 
   .hero-art {
@@ -989,20 +984,22 @@ h2 {
 /* SMALL MOBILE */
 
 @media (max-width: 380px) {
-  .hero-copy::before {
-    height: 320px;
+  .header {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .header-logo {
+    width: 125px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding-top: 55px;
   }
 
   .hero h1 {
     font-size: 48px;
-  }
-
-  .brand {
-    padding: 0 8px;
-  }
-
-  .header-logo {
-    width: 145px;
   }
 
   .price-item h3 {

@@ -249,12 +249,15 @@ function App() {
 
       <header className="header">
         <button
-          className="menu-toggle"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation"
-          aria-expanded={menuOpen}
+          className="brand"
+          onClick={() => navigate('home')}
+          aria-label="Luxe Spray Tanning Glasgow home"
         >
-          {menuOpen ? '✕' : '☰'}
+          <img
+            className="header-logo"
+            src={luxeGoldLogo}
+            alt="Luxe Spray Tanning Glasgow"
+          />
         </button>
 
         <nav className={menuOpen ? 'navigation open' : 'navigation'}>
@@ -272,6 +275,15 @@ function App() {
             BOOK NOW
           </button>
         </nav>
+
+        <button
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? '✕' : '☰'}
+        </button>
       </header>
 
       <main>
@@ -279,15 +291,7 @@ function App() {
           <>
             <section className="hero">
               <div className="hero-copy">
-                <div className="hero-logo-panel">
-                  <img
-                    className="hero-logo"
-                    src={luxeGoldLogo}
-                    alt="Luxe Spray Tanning Glasgow"
-                  />
-                </div>
-
-                <div className="hero-heading" style={{ marginTop: '32px' }}>
+                <div className="hero-heading">
                   <span className="eyebrow">THE LUXE EXPERIENCE</span>
 
                   <h1>
