@@ -249,18 +249,6 @@ function App() {
 
       <header className="header">
         <button
-          className="brand"
-          onClick={() => navigate('home')}
-          aria-label="Luxe Spray Tanning Glasgow home"
-        >
-          <img
-            className="header-logo"
-            src={luxeGoldLogo}
-            alt="Luxe Spray Tanning Glasgow"
-          />
-        </button>
-
-        <button
           className="menu-toggle"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
@@ -294,25 +282,54 @@ function App() {
               style={{
                 display: 'flex',
                 flexDirection: 'column',
-                justifyContent: 'center',
+                justifyContent: 'flex-start',
                 alignItems: 'center',
                 textAlign: 'center',
+                paddingTop: '25px',
               }}
             >
               <div
                 className="hero-copy"
                 style={{
                   width: '100%',
-                  maxWidth: '750px',
+                  maxWidth: '1000px',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   margin: '0 auto',
+                  padding: '0',
                 }}
               >
-                <span className="eyebrow">THE LUXE EXPERIENCE</span>
+                <img
+                  className="hero-logo"
+                  src={luxeGoldLogo}
+                  alt="Luxe Spray Tanning Glasgow"
+                  style={{
+                    display: 'block',
+                    width: '500px',
+                    maxWidth: '90%',
+                    height: 'auto',
+                    maxHeight: 'none',
+                    objectFit: 'contain',
+                    marginBottom: '4px',
+                  }}
+                />
 
-                <h1>
+                <span
+                  className="eyebrow"
+                  style={{ marginBottom: '10px' }}
+                >
+                  THE LUXE EXPERIENCE
+                </span>
+
+                <h1
+                  style={{
+                    fontSize: 'clamp(36px, 4.5vw, 54px)',
+                    lineHeight: 1,
+                    marginTop: '0',
+                    marginBottom: '20px',
+                  }}
+                >
                   Your Glow.
                   <br />
                   <em>Your Way.</em>
@@ -320,7 +337,7 @@ function App() {
 
                 <div
                   className="hero-divider"
-                  style={{ margin: '28px auto' }}
+                  style={{ margin: '22px auto' }}
                 >
                   <span />
                   ✦
