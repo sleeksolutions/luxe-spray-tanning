@@ -227,6 +227,22 @@ function App() {
     }
   }, [])
 
+  // Load the Elfsight platform script when the Reviews page is opened.
+  useEffect(() => {
+    if (page !== 'reviews') return
+
+    const scriptId = 'elfsight-platform-script'
+
+    if (document.getElementById(scriptId)) return
+
+    const script = document.createElement('script')
+    script.id = scriptId
+    script.src = 'https://elfsightcdn.com/platform.js'
+    script.async = true
+
+    document.body.appendChild(script)
+  }, [page])
+
   const navigate = (nextPage: Page) => {
     setPage(nextPage)
     setMenuOpen(false)
@@ -638,14 +654,11 @@ function App() {
               Discover feedback from our lovely customers.
             </p>
 
-            <div className="booking-placeholder">
-              <h2>Customer reviews.</h2>
-              <p>
-                Our Facebook customer recommendations will be displayed here.
-              </p>
-              <span className="placeholder-label">
-                FACEBOOK REVIEWS INTEGRATION COMING SOON
-              </span>
+            <div className="reviews-widget-container">
+              <div
+                className="elfsight-app-6072988a-679a-4c2e-9dbe-44d5b27e095e"
+                data-elfsight-app-lazy
+              />
             </div>
           </section>
         )}
