@@ -652,8 +652,8 @@ function App() {
             <h1>The Luxe <em>community.</em></h1>
 
             <p className="page-intro">
-              Your experience means everything to us.
-              Discover feedback from our lovely customers.
+              Our client satisfaction is important to us. Discover what our lovely,
+              valued customers have said about their luxe tan experience.
             </p>
 
             {/* Elfsight Facebook Reviews | Luxe Spray Tanning - Facebook Reviews */}
