@@ -10,12 +10,50 @@ import './App.css'
 
 type Page = 'home' | 'about' | 'services' | 'aftercare' | 'booking' | 'reviews'
 
-const services = [
-  { name: 'Express Tan', price: '£30', description: 'A personalised express tanning treatment.' },
-  { name: 'Original Tan', price: '£25', description: 'Our classic professional spray tan.' },
-  { name: 'Under 16 Express', price: '£20', description: 'Express tanning treatment.' },
-  { name: 'Under 16 Original', price: '£15', description: 'Original tanning treatment.' },
-  { name: 'Bring a Friend', price: '£20 each', description: 'Original tan when booking together.' },
+type Service = {
+  name: string
+  price: string
+  description: string
+  details?: string
+}
+
+const services: Service[] = [
+  {
+    name: 'Express Tan',
+    price: '£30',
+    description: 'A personalised express tanning treatment.',
+    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
+  },
+  {
+    name: 'Original Tan',
+    price: '£25',
+    description: 'Our classic professional spray tan.',
+    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
+  },
+  {
+    name: 'Under 16 Express',
+    price: '£20',
+    description: 'Express tanning treatment.',
+    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
+  },
+  {
+    name: 'Under 16 Original',
+    price: '£15',
+    description: 'Original tanning treatment.',
+    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
+  },
+  {
+    name: 'Group Tan',
+    price: '£20 each',
+    description: 'Original tan when booking together.',
+    details: 'When you come for a tan as a group, pay only £20 per person. We offer discounted rates for groups for events or getting ready with friends.',
+  },
+  {
+    name: 'Luxe Original Tan Membership',
+    price: '£70',
+    description: 'Enjoy four original spray tans with our exclusive membership.',
+    details: 'Unlock the secret to a constant sun-kissed glow with our exclusive membership. Enjoy 4 spray tans (used across 6 weeks), giving you the flexibility to tan whenever it suits! Payment is taken on your first tan of the package.\n\nPlease note: this offer does not apply to express tans.',
+  },
 ]
 
 const luxeFeatures = [
@@ -192,6 +230,7 @@ function WhyLuxeCarousel() {
 function App() {
   const [page, setPage] = useState<Page>('home')
   const [menuOpen, setMenuOpen] = useState(false)
+  const [expandedService, setExpandedService] = useState<string | null>(null)
 
   useEffect(() => {
     const iframe = document.getElementById(
@@ -249,6 +288,12 @@ function App() {
     setPage(nextPage)
     setMenuOpen(false)
     window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const toggleService = (serviceName: string) => {
+    setExpandedService((current) =>
+      current === serviceName ? null : serviceName
+    )
   }
 
   const navItems: { label: string; page: Page }[] = [
@@ -535,12 +580,45 @@ function App() {
 
             <div className="price-list">
               {services.map((service) => (
-                <article className="price-item" key={service.name}>
-                  <div>
-                    <h3>{service.name}</h3>
-                    <p>{service.description}</p>
-                  </div>
-                  <strong>{service.price}</strong>
+                <article className="price-item service-accordion" key={service.name}>
+                  <button
+                    className="service-accordion-trigger"
+                    onClick={() => toggleService(service.name)}
+                    aria-expanded={expandedService === service.name}
+                    aria-controls={`service-details-${service.name.replace(/\s+/g, '-').toLowerCase()}`}
+                  >
+                    <span className="service-accordion-heading">
+                      <span className="service-accordion-name">{service.name}</span>
+                      <span className="service-accordion-short-description">
+                        {service.description}
+                      </span>
+                    </span>
+
+                    <span className="service-accordion-right">
+                      <strong>{service.price}</strong>
+                      <span
+                        className={expandedService === service.name ? 'service-chevron expanded' : 'service-chevron'}
+                        aria-hidden="true"
+                      >
+                       ⌄
+                      </span>
+                    </span>
+                  </button>
+
+                  {expandedService === service.name && service.details && (
+                    <div
+                      className="service-accordion-content"
+                      id={`service-details-${service.name.replace(/\s+/g, '-').toLowerCase()}`}
+                    >
+                      {service.details.split('\n').map((paragraph, index) =>
+                        paragraph ? (
+                          <p key={index}>{paragraph}</p>
+                        ) : (
+                          <div className="service-details-spacer" key={index} />
+                        )
+                      )}
+                    </div>
+                  )}
                 </article>
               ))}
             </div>
