@@ -227,7 +227,9 @@ function App() {
     }
   }, [])
 
-  // Load the Elfsight platform script when the Reviews page is opened.
+  // ELFSIGHT FACEBOOK REVIEWS EMBED
+  // Loads the Elfsight platform script when the Reviews page is opened.
+
   useEffect(() => {
     if (page !== 'reviews') return
 
@@ -654,6 +656,7 @@ function App() {
               Discover feedback from our lovely customers.
             </p>
 
+            {/* Elfsight Facebook Reviews | Luxe Spray Tanning - Facebook Reviews */}
             <div className="reviews-widget-container">
               <div
                 className="elfsight-app-6072988a-679a-4c2e-9dbe-44d5b27e095e"
