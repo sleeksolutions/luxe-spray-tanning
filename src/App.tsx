@@ -277,90 +277,46 @@ function App() {
       <main>
         {page === 'home' && (
           <>
-            <section
-              className="hero"
-              style={{
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'flex-start',
-                alignItems: 'center',
-                textAlign: 'center',
-                paddingTop: '25px',
-              }}
-            >
-              <div
-                className="hero-copy"
-                style={{
-                  width: '100%',
-                  maxWidth: '1000px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  margin: '0 auto',
-                  padding: '0',
-                }}
-              >
-                <img
-                  className="hero-logo"
-                  src={luxeGoldLogo}
-                  alt="Luxe Spray Tanning Glasgow"
-                  style={{
-                    display: 'block',
-                    width: '500px',
-                    maxWidth: '90%',
-                    height: 'auto',
-                    maxHeight: 'none',
-                    objectFit: 'contain',
-                    marginBottom: '4px',
-                  }}
-                />
+            <section className="hero">
+              <div className="hero-copy">
+                <div className="hero-logo-panel">
+                  <img
+                    className="hero-logo"
+                    src={luxeGoldLogo}
+                    alt="Luxe Spray Tanning Glasgow"
+                  />
+                </div>
 
-                <span
-                  className="eyebrow"
-                  style={{ marginBottom: '10px' }}
-                >
-                  THE LUXE EXPERIENCE
-                </span>
+                <div className="hero-heading" style={{ marginTop: '32px' }}>
+                  <span className="eyebrow">THE LUXE EXPERIENCE</span>
 
-                <h1
-                  style={{
-                    fontSize: 'clamp(36px, 4.5vw, 54px)',
-                    lineHeight: 1,
-                    marginTop: '0',
-                    marginBottom: '20px',
-                  }}
-                >
-                  Your Glow.
-                  <br />
-                  <em>Your Way.</em>
-                </h1>
+                  <h1>
+                    Your Glow.
+                    <br />
+                    <em>Your Way.</em>
+                  </h1>
 
-                <div
-                  className="hero-divider"
-                  style={{ margin: '22px auto' }}
-                >
+                  <p>
+                    A personalised tanning experience,
+                    <br className="hero-desktop-break" />
+                    designed around you.
+                  </p>
+                </div>
+
+                <div className="hero-divider">
                   <span />
                   ✦
                   <span />
                 </div>
 
-                <p>
-                  Luxury spray tanning, tailored to you.
-                  <br />
-                  Professional treatments. Beautiful results.
-                </p>
-
                 <button
-                  className="gold-button"
+                  className="gold-button hero-book-button"
                   onClick={() => navigate('booking')}
                 >
                   BOOK YOUR TAN <span>→</span>
                 </button>
 
-                <div
-                  className="hero-location"
-                  style={{ justifyContent: 'center' }}
-                >
+                <div className="hero-location">
                   <span>10+ YEARS EXPERIENCE</span>
                   <span>GLASGOW · G82</span>
                 </div>
@@ -530,7 +486,7 @@ function App() {
             </div>
 
             <div className="care-block">
-              <h2>Your glow, your confidence, <em>your Luxe experience.</em> </h2>
+              <h2>Your glow, your confidence, <em>your Luxe experience.</em></h2>
               <p>
                 I look forward to welcoming you to Luxe Spray Tans Glasgow.
               </p>
