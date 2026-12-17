@@ -1,4 +1,3 @@
-
 import { useState, useEffect, useRef } from 'react'
 import luxeGoldLogo from './assets/luxegoldlogo.png'
 import TenYearsExperience from './assets/TenYearsExperience.png'
@@ -22,25 +21,25 @@ const services: Service[] = [
     name: 'Express Tan',
     price: '£30',
     description: 'A personalised express tanning treatment.',
-    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
+    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
   },
   {
     name: 'Original Tan',
     price: '£25',
     description: 'Our classic professional spray tan.',
-    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
+    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
   },
   {
     name: 'Under 16 Express',
     price: '£20',
     description: 'Express tanning treatment.',
-    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
+    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
   },
   {
     name: 'Under 16 Original',
     price: '£15',
     description: 'Original tanning treatment.',
-    details: 'Perfect for a busy schedule and preparing for last minute plans. This service is our classic spray tan.',
+    details: 'ALL EXPRESS TANS ARE CUSTOM TO YOUR SKIN TONE AND UNIQUELY TAILORED TO YOU.\n\nEach tanning solution is carefully mixed to suit your undertone and desired result, ensuring a flawless and natural looking glow every time.',
   },
   {
     name: 'Group Tan',
@@ -600,7 +599,7 @@ function App() {
                         className={expandedService === service.name ? 'service-chevron expanded' : 'service-chevron'}
                         aria-hidden="true"
                       >
-                       ⌄
+                        ⌄
                       </span>
                     </span>
                   </button>
